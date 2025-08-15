@@ -1,0 +1,54 @@
+.subheader_container{
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 0.5px solid #aaa;
+  background: white;
+  position: sticky;
+  top: 0;
+}
+
+.subheader_wrapper{
+  width: 97%;
+  height: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.subheader_logo h2{
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.subheader_left{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.subheader_left ul{
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.subheader_left ul li{
+  cursor: pointer;
+}
+
+.subheader_left button{
+  width: 150px;
+  height: 30px;
+  border-radius: 15px;
+  background: #2975e1;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.subheader_search input{
+  display: none;
+}
